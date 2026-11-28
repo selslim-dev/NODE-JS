@@ -1,0 +1,22 @@
+{
+  "name": "natours",
+  "version": "1.0.0",
+  "description": "learning Node express 7 monog DB",
+  "homepage": "https://github.com/selslim-dev/NODE-JS/tree/main#readme",
+  "bugs": {
+    "url": "https://github.com/selslim-dev/NODE-JS/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/selslim-dev/NODE-JS.git#main"
+  },
+  "author": "slim selmani",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
